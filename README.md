@@ -8,15 +8,15 @@ I am a **Full Stack Developer focused on modern solutions**.
 
 <p align="left">
   <!-- Next.js -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="50" alt="Next.js"/>
+  <img src="https://skillicons.dev/icons?i=nextjs" height="50" alt="Next.js"/>
   <!-- Flutter -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="50" alt="Flutter"/>
+  <img src="https://skillicons.dev/icons?i=flutter" height="50" alt="Flutter"/>
   <!-- C# -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="50" alt="C#"/>
-  <!-- .NET -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg" height="50" alt=".NET"/>
+  <img src="https://skillicons.dev/icons?i=cs" height="50" alt="C#"/>
+  <!-- .NET / ASP.NET -->
+  <img src="https://skillicons.dev/icons?i=dotnet" height="50" alt=".NET / ASP.NET"/>
   <!-- MySQL -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="50" alt="MySQL"/>
+  <img src="https://skillicons.dev/icons?i=mysql" height="50" alt="MySQL"/>
 </p>
 
 ---
@@ -25,10 +25,10 @@ I am a **Full Stack Developer focused on modern solutions**.
 
 <p align="left">
   <a href="https://www.linkedin.com/in/fernando-paiva-12b8371b1" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="50" alt="LinkedIn"/>
+    <img src="https://skillicons.dev/icons?i=linkedin" height="50" alt="LinkedIn"/>
   </a>
   <a href="https://www.fpsolucoeseinfra.com.br" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="50" alt="Website"/>
+    <img src="https://skillicons.dev/icons?i=htmx" height="50" alt="Website"/>
   </a>
 </p>
 
