@@ -41,9 +41,3 @@ I am a **Full Stack Developer focused on modern solutions**.
 🌍 Founder of [fpsolucoeseinfra.com.br](https://www.fpsolucoeseinfra.com.br) – delivering **infrastructure and IT solutions** with a modern touch.  
 
 ---
-
-## 📊 GitHub Stats  
-
-![Fernando's GitHub stats](https://github-readme-stats.vercel.app/api?username=fernandpaiva&show_icons=true&theme=radical)
-
----
