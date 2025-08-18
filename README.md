@@ -28,7 +28,7 @@ I am a **Full Stack Developer focused on modern solutions**.
     <img src="https://skillicons.dev/icons?i=linkedin" height="50" alt="LinkedIn"/>
   </a>
   <a href="https://www.fpsolucoeseinfra.com.br" target="_blank">
-    <img src="https://skillicons.dev/icons?i=html" height="50" alt="Website"/> 
+    <img src="https://img.shields.io/badge/🌍%20Website-2EA44F?style=for-the-badge" height="30" alt="Website"/>
   </a>
 </p>
 
