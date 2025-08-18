@@ -11,10 +11,10 @@ I am a **Full Stack Developer focused on modern solutions**.
   <img src="https://skillicons.dev/icons?i=nextjs" height="50" alt="Next.js"/>
   <!-- Flutter -->
   <img src="https://skillicons.dev/icons?i=flutter" height="50" alt="Flutter"/>
+  <!-- C# -->
+  <img src="https://skillicons.dev/icons?i=cs" height="50" alt="C#"/>
   <!-- .NET / ASP.NET -->
   <img src="https://skillicons.dev/icons?i=dotnet" height="50" alt=".NET / ASP.NET"/>
-  <!-- SQL Server (genérico como database) -->
-  <img src="https://skillicons.dev/icons?i=database" height="50" alt="SQL Server"/>
   <!-- MySQL -->
   <img src="https://skillicons.dev/icons?i=mysql" height="50" alt="MySQL"/>
 </p>
@@ -28,7 +28,7 @@ I am a **Full Stack Developer focused on modern solutions**.
     <img src="https://skillicons.dev/icons?i=linkedin" height="50" alt="LinkedIn"/>
   </a>
   <a href="https://www.fpsolucoeseinfra.com.br" target="_blank">
-    <img src="https://img.shields.io/badge/🌍%20Website-2EA44F?style=for-the-badge" height="30" alt="Website"/>
+    <img src="https://skillicons.dev/icons?i=htmx" height="50" alt="Website"/>
   </a>
 </p>
 
