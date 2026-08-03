@@ -27,9 +27,6 @@ I am a **Full Stack Developer focused on modern solutions**.
   <a href="https://www.linkedin.com/in/fernando-paiva-12b8371b1" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" height="50" alt="LinkedIn"/>
   </a>
-  <a href="https://www.fpsolucoeseinfra.com.br" target="_blank">
-    <img src="https://skillicons.dev/icons?i=htmx" height="50" alt="Website"/>
-  </a>
 </p>
 
 ---
@@ -38,6 +35,5 @@ I am a **Full Stack Developer focused on modern solutions**.
 
 🚀 Passionate about building **scalable applications** and delivering **modern solutions**.  
 💡 Always exploring **new technologies** to create innovative and impactful systems.  
-🌍 Founder of [fpsolucoeseinfra.com.br](https://www.fpsolucoeseinfra.com.br) – delivering **infrastructure and IT solutions** with a modern touch.  
 
 ---
